@@ -1,0 +1,21 @@
+subset,excluded_target,configuration,n_crash_pairs,n_cov_pairs,mean_cov_red_pct,mean_crash_red_pct,mean_stack_red_pct,source_file
+All_common_8,None,FuzzSnare (Full),8,8,14.937500,100.000000,100.000000,paired_results_all.csv
+All_common_8,None,CatchFuzz,8,8,55.142500,62.654875,61.545725,paired_results_all.csv
+All_common_8,None,AntiFuzz,8,8,16.020000,-278.533750,56.723750,paired_results_all.csv
+All_common_8,None,FUZZIFICATION (SpeedBump + BranchTrap),8,5,0.662000,0.877500,27.205000,paired_results_all.csv
+All_common_8,None,BranchTrap,8,8,0.130000,-5.908750,7.331250,paired_results_all.csv
+Drop_mp3gain,mp3gain,FuzzSnare (Full),6,6,17.521667,100.000000,100.000000,paired_results_all.csv
+Drop_mp3gain,mp3gain,CatchFuzz,6,6,47.018333,50.762050,51.477633,paired_results_all.csv
+Drop_mp3gain,mp3gain,AntiFuzz,6,6,18.083333,-403.045000,47.853333,paired_results_all.csv
+Drop_mp3gain,mp3gain,FUZZIFICATION (SpeedBump + BranchTrap),6,3,-0.506667,-32.163333,2.940000,paired_results_all.csv
+Drop_mp3gain,mp3gain,BranchTrap,6,6,-0.280000,-28.070000,-1.336667,paired_results_all.csv
+Drop_pdftotext,pdftotext,FuzzSnare (Full),5,5,8.926000,100.000000,100.000000,paired_results_all.csv
+Drop_pdftotext,pdftotext,CatchFuzz,5,5,31.806000,40.247800,38.473160,paired_results_all.csv
+Drop_pdftotext,pdftotext,AntiFuzz,5,5,14.044000,-493.986000,58.258000,paired_results_all.csv
+Drop_pdftotext,pdftotext,FUZZIFICATION (SpeedBump + BranchTrap),5,2,2.415000,1.466000,37.416000,paired_results_all.csv
+Drop_pdftotext,pdftotext,BranchTrap,5,5,-0.116000,-16.462000,1.016000,paired_results_all.csv
+Drop_wav2swf,wav2swf,FuzzSnare (Full),5,5,17.848000,100.000000,100.000000,paired_results_all.csv
+Drop_wav2swf,wav2swf,CatchFuzz,5,5,88.228000,99.333340,96.700000,paired_results_all.csv
+Drop_wav2swf,wav2swf,AntiFuzz,5,5,15.520000,86.332000,65.834000,paired_results_all.csv
+Drop_wav2swf,wav2swf,FUZZIFICATION (SpeedBump + BranchTrap),5,5,0.662000,39.938000,46.112000,paired_results_all.csv
+Drop_wav2swf,wav2swf,BranchTrap,5,5,0.868000,31.238000,24.048000,paired_results_all.csv

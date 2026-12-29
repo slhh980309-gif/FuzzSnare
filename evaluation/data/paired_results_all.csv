@@ -1,0 +1,173 @@
+configuration,campaign,target,fuzzer,completed_rounds,cov_ori_mean,cov_trt_mean,cov_red_pct,crash_ori_mean,crash_trt_mean,crash_red_pct,stack_ori_mean,stack_trt_mean,stack_red_pct,included_sets,exclusion_reason,source_file
+FuzzSnare (Full),LLVM12_Main,mp3gain,SLIME,3,791.00,797.00,-0.7600,4.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,mp3gain,MOPT,3,794.33,738.00,7.0900,3.33,0.00,100.0000,1.67,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,mp3gain,EcoFuzz,3,787.33,730.00,7.2800,2.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,mp3gain,AFLFast,3,773.67,694.00,10.3000,0.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,tiffsplit,SLIME,3,7101.67,3307.00,53.4300,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,tiffsplit,MOPT,3,7023.67,2470.33,64.8300,9.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,tiffsplit,EcoFuzz,3,6570.67,1839.67,72.0000,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,tiffsplit,AFLFast,3,5687.00,2799.00,50.7800,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,pdftotext,SLIME,3,15205.33,10609.00,30.2300,296.67,0.00,100.0000,7.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,pdftotext,MOPT,3,14994.67,10584.67,29.4100,243.33,0.00,100.0000,7.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,pdftotext,EcoFuzz,3,13031.00,10354.33,20.5400,14.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,pdftotext,AFLFast,3,13963.33,10483.67,24.9200,44.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,wav2swf,SLIME,3,400.00,398.00,0.5000,13.33,0.67,95.0000,6.00,0.67,88.8900,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,wav2swf,MOPT,3,405.33,375.33,7.4000,10.33,0.00,100.0000,4.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,wav2swf,EcoFuzz,3,402.33,354.67,11.8500,12.00,0.00,100.0000,5.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare (Full),LLVM12_Main,wav2swf,AFLFast,3,405.67,361.00,11.0100,11.33,0.00,100.0000,6.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+CatchFuzz,LLVM12_Main,mp3gain,SLIME,3,796.33,537.00,32.5700,2.67,1.00,62.5000,0.33,1.00,-203.0303,cov_full;crash_full,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,mp3gain,MOPT,3,820.67,180.00,78.0700,10.00,0.33,96.6667,2.00,0.33,83.5000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,mp3gain,EcoFuzz,3,819.33,156.00,80.9600,1.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,mp3gain,AFLFast,3,800.33,156.00,80.5100,1.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,tiffsplit,SLIME,3,7269.33,6481.33,10.8400,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,tiffsplit,MOPT,3,8471.33,75.00,99.1100,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,tiffsplit,EcoFuzz,3,6478.00,75.00,98.8400,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,tiffsplit,AFLFast,3,7488.67,75.00,99.0000,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,pdftotext,SLIME,3,15237.67,14769.00,3.0800,272.33,211.00,22.5214,7.33,7.33,0.0000,cov_full;crash_full,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,pdftotext,MOPT,3,15389.00,829.00,94.6100,280.33,0.00,100.0000,6.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,pdftotext,EcoFuzz,3,12521.67,829.00,93.3800,7.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,pdftotext,AFLFast,3,14106.33,829.00,94.1200,78.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,wav2swf,SLIME,3,408.00,246.00,39.7100,17.67,1.00,94.3396,7.33,1.00,86.3574,cov_full;crash_full,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,wav2swf,MOPT,3,420.00,420.00,0.0000,31.33,29.33,6.3830,8.00,8.00,0.0000,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,wav2swf,EcoFuzz,3,420.00,420.00,0.0000,26.00,25.67,1.2821,7.67,7.33,4.4329,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+CatchFuzz,LLVM12_Main,wav2swf,AFLFast,3,420.00,420.00,0.0000,32.33,33.33,-3.0928,7.67,7.33,4.4329,cov_full;crash_full;common8_crash;common8_cov,None,catchfuzz_primary_3r
+AntiFuzz,LLVM12_Main,mp3gain,SLIME,3,796.00,755.67,5.0700,4.67,0.33,92.8600,1.00,0.33,66.6700,cov_full;crash_full,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,mp3gain,MOPT,3,821.67,759.00,7.6300,3.33,0.33,90.0000,1.00,0.33,66.6700,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,mp3gain,EcoFuzz,3,814.67,716.67,12.0300,1.67,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,mp3gain,AFLFast,3,792.00,707.67,10.6500,0.00,0.33,,0.00,0.33,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,tiffsplit,SLIME,3,7450.67,2844.00,61.8300,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,tiffsplit,MOPT,3,8458.67,2000.00,76.3600,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,tiffsplit,EcoFuzz,3,7896.00,1756.67,77.7500,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,tiffsplit,AFLFast,3,7573.33,2067.00,72.7100,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,pdftotext,SLIME,3,14923.00,12471.33,16.4300,208.00,1.67,99.2000,6.67,1.00,85.0000,cov_full;crash_full,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,pdftotext,MOPT,3,15628.33,11509.00,26.3600,390.33,0.67,99.8300,5.33,0.67,87.5000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,pdftotext,EcoFuzz,3,12429.00,10893.00,12.3600,5.00,0.33,93.3300,1.33,0.33,75.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,pdftotext,AFLFast,3,13820.67,11164.67,19.2200,77.67,40.00,48.5000,1.00,1.00,0.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,wav2swf,SLIME,3,406.67,355.67,12.5400,11.33,179.67,-1485.2900,4.67,5.00,-7.1400,cov_full;crash_full,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,wav2swf,MOPT,3,420.00,353.00,15.9500,31.00,637.67,-1956.9900,8.33,5.00,40.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,wav2swf,EcoFuzz,3,420.00,344.00,18.1000,29.00,147.00,-406.9000,8.67,5.00,42.3100,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+AntiFuzz,LLVM12_Main,wav2swf,AFLFast,3,420.00,350.67,16.5100,33.67,133.33,-296.0400,8.67,5.00,42.3100,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,mp3gain,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,mp3gain,MOPT,3,801.33,783.00,2.2900,3.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,mp3gain,EcoFuzz,3,788.67,768.67,2.5400,2.67,0.00,100.0000,0.67,0.00,100.0000,cov_full;crash_full;common8_crash;common8_cov,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,mp3gain,AFLFast,3,766.00,758.67,0.9600,1.00,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,tiffsplit,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,tiffsplit,MOPT,3,6749.67,6690.33,0.8800,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,tiffsplit,EcoFuzz,3,6125.33,6286.33,-2.6300,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,tiffsplit,AFLFast,3,5406.00,5582.33,-3.2600,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,pdftotext,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,pdftotext,MOPT,3,15115.67,15270.00,-1.0200,296.33,291.33,1.6900,6.00,5.67,5.5600,cov_full;crash_full;common8_crash;common8_cov,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,pdftotext,EcoFuzz,3,12470.00,12509.00,-0.3100,5.67,4.67,17.6500,1.33,1.00,25.0000,cov_full;crash_full;common8_crash;common8_cov,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,pdftotext,AFLFast,3,13648.00,13673.67,-0.1900,57.67,69.00,-19.6500,1.00,1.00,0.0000,cov_full;crash_full;common8_crash;common8_cov,None,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,wav2swf,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,wav2swf,MOPT,3,63560.00,28900.33,,8.33,20.67,-148.0000,5.33,5.67,-6.2500,crash_full;common8_crash,cov_map_saturated_64KB,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,wav2swf,EcoFuzz,3,33603.67,25482.33,,10.00,13.67,-36.6700,5.00,5.33,-6.6700,crash_full;common8_crash,cov_map_saturated_64KB,fuzzification_primary_3r
+FUZZIFICATION (SpeedBump + BranchTrap),LLVM12_Main,wav2swf,AFLFast,3,65536.00,55567.67,,16.67,18.00,-8.0000,6.33,6.33,0.0000,crash_full;common8_crash,cov_map_saturated_64KB,fuzzification_primary_3r
+BranchTrap,LLVM12_Main,mp3gain,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+BranchTrap,LLVM12_Main,mp3gain,MOPT,3,797.67,789.00,1.0900,4.33,2.33,46.1500,1.00,1.00,0.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,mp3gain,EcoFuzz,3,798.67,785.67,1.6300,1.33,0.33,75.0000,1.00,0.33,66.6700,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,mp3gain,AFLFast,3,767.00,764.00,0.3900,4.00,2.00,50.0000,1.00,1.00,0.0000,cov_full;crash_full,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,tiffsplit,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+BranchTrap,LLVM12_Main,tiffsplit,MOPT,3,6788.00,6770.00,0.2700,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+BranchTrap,LLVM12_Main,tiffsplit,EcoFuzz,3,6455.33,6442.33,0.2000,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+BranchTrap,LLVM12_Main,tiffsplit,AFLFast,3,5372.67,5482.67,-2.0500,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+BranchTrap,LLVM12_Main,pdftotext,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+BranchTrap,LLVM12_Main,pdftotext,MOPT,3,15311.67,15135.33,1.1500,348.33,249.33,28.4200,7.00,5.00,28.5700,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,pdftotext,EcoFuzz,3,12619.33,12556.67,0.5000,7.00,7.67,-9.5200,1.00,1.00,0.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,pdftotext,AFLFast,3,13726.00,13730.00,-0.0300,74.33,62.33,16.1400,1.33,1.00,25.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,wav2swf,SLIME,0,,,,,,,,,,Excluded,LLVM_5.0.2_incompatible_with_SLIME_LLVM12_LTO,aflpp_400c_3r
+BranchTrap,LLVM12_Main,wav2swf,MOPT,3,419.33,411.67,1.8300,11.67,27.00,-131.4300,5.00,6.00,-20.0000,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,wav2swf,EcoFuzz,3,396.67,417.67,-5.2900,14.33,19.00,-32.5600,4.67,6.33,-35.7100,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+BranchTrap,LLVM12_Main,wav2swf,AFLFast,3,418.67,418.00,0.1600,12.67,17.67,-39.4700,5.67,6.00,-5.8800,cov_full;crash_full;common8_crash;common8_cov,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,mp3gain,SLIME,3,791.00,781.33,1.2200,4.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,mp3gain,MOPT,3,794.33,748.33,5.7900,3.33,0.00,100.0000,1.67,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,mp3gain,EcoFuzz,3,787.33,725.33,7.8700,2.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,mp3gain,AFLFast,3,773.67,733.33,5.2100,0.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,tiffsplit,SLIME,3,7101.67,7113.67,-0.1700,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,tiffsplit,MOPT,3,7023.67,6975.00,0.6900,9.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,tiffsplit,EcoFuzz,3,6570.67,6384.00,2.8400,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,tiffsplit,AFLFast,3,5687.00,5672.33,0.2600,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,pdftotext,SLIME,3,15205.33,10612.33,30.2100,296.67,0.00,100.0000,7.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,pdftotext,MOPT,3,14994.67,10602.67,29.2900,243.33,0.00,100.0000,7.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,pdftotext,EcoFuzz,3,13031.00,10316.67,20.8300,14.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,pdftotext,AFLFast,3,13963.33,10313.33,26.1400,44.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,wav2swf,SLIME,3,400.00,404.67,-1.1700,13.33,1.33,90.0000,6.00,1.00,83.3300,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,wav2swf,MOPT,3,405.33,398.67,1.6400,10.33,0.00,100.0000,4.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,wav2swf,EcoFuzz,3,402.33,404.33,-0.5000,12.00,0.67,94.4400,5.33,0.33,93.7500,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Score,LLVM12_Main,wav2swf,AFLFast,3,405.67,404.00,0.4100,11.33,1.67,85.2900,6.33,1.00,84.2100,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,mp3gain,SLIME,3,791.00,766.00,3.1600,4.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,mp3gain,MOPT,3,794.33,762.00,4.0700,3.33,0.00,100.0000,1.67,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,mp3gain,EcoFuzz,3,787.33,736.33,6.4800,2.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,mp3gain,AFLFast,3,773.67,729.00,5.7700,0.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,tiffsplit,SLIME,3,7101.67,4193.33,40.9500,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,tiffsplit,MOPT,3,7023.67,3125.33,55.5000,9.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,tiffsplit,EcoFuzz,3,6570.67,1776.00,72.9700,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,tiffsplit,AFLFast,3,5687.00,2520.00,55.6900,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,pdftotext,SLIME,3,15205.33,10657.00,29.9100,296.67,0.00,100.0000,7.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,pdftotext,MOPT,3,14994.67,10647.33,28.9900,243.33,0.00,100.0000,7.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,pdftotext,EcoFuzz,3,13031.00,10305.33,20.9200,14.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,pdftotext,AFLFast,3,13963.33,10654.67,23.7000,44.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,wav2swf,SLIME,3,400.00,396.00,1.0000,13.33,1.00,92.5000,6.00,1.00,83.3300,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,wav2swf,MOPT,3,405.33,401.00,1.0700,10.33,0.00,100.0000,4.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,wav2swf,EcoFuzz,3,402.33,352.33,12.4300,12.00,0.00,100.0000,5.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Gate,LLVM12_Main,wav2swf,AFLFast,3,405.67,345.00,14.9500,11.33,0.00,100.0000,6.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,mp3gain,SLIME,3,791.00,786.33,0.5900,4.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,mp3gain,MOPT,3,794.33,757.33,4.6580,3.33,0.00,100.0000,1.67,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,mp3gain,EcoFuzz,3,787.33,724.33,8.0017,2.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,mp3gain,AFLFast,3,773.67,721.00,6.8074,0.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,tiffsplit,SLIME,3,7101.67,3604.00,49.2513,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,tiffsplit,MOPT,3,7023.67,2638.67,62.4318,9.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,tiffsplit,EcoFuzz,3,6570.67,1753.67,73.3107,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,tiffsplit,AFLFast,3,5687.00,2913.33,48.7721,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,pdftotext,SLIME,3,15205.33,10634.33,30.0618,296.67,0.00,100.0000,7.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,pdftotext,MOPT,3,14994.67,10606.00,29.2682,243.33,0.00,100.0000,7.00,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,pdftotext,EcoFuzz,3,13031.00,10314.00,20.8503,14.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,pdftotext,AFLFast,3,13963.33,10470.67,25.0131,44.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,wav2swf,SLIME,3,400.00,405.00,-1.2500,13.33,0.67,95.0000,6.00,0.67,88.8889,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,wav2swf,MOPT,3,405.33,387.00,4.5230,10.33,0.33,96.7742,4.33,0.33,92.3077,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,wav2swf,EcoFuzz,3,402.33,351.00,12.7589,12.00,0.67,94.4444,5.33,0.67,87.5000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o Stage,LLVM12_Main,wav2swf,AFLFast,3,405.67,362.67,10.5998,11.33,0.00,100.0000,6.33,0.00,100.0000,cov_full;crash_full,None,llvm12_primary_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,mp3gain,SLIME,3,791.00,794.67,-0.4635,4.00,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,mp3gain,MOPT,3,794.33,795.00,-0.0839,3.33,0.00,100.0000,1.67,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,mp3gain,EcoFuzz,3,787.33,797.33,-1.2701,2.33,0.00,100.0000,1.00,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,mp3gain,AFLFast,3,773.67,767.67,0.7755,0.33,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,tiffsplit,SLIME,3,7101.67,7153.67,-0.7322,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,tiffsplit,MOPT,3,7023.67,7160.33,-1.9458,9.67,0.00,100.0000,0.33,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,tiffsplit,EcoFuzz,3,6570.67,6771.67,-3.0591,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,tiffsplit,AFLFast,3,5687.00,6039.00,-6.1896,0.00,0.00,,0.00,0.00,,cov_full,zero_baseline_crashes,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,pdftotext,SLIME,3,15205.33,15114.67,0.5963,296.67,0.00,100.0000,7.33,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,pdftotext,MOPT,3,14994.67,15342.00,-2.3164,243.33,16.67,93.1507,7.00,2.00,71.4286,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,pdftotext,EcoFuzz,3,13031.00,12562.00,3.5991,14.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,pdftotext,AFLFast,3,13963.33,13958.67,0.0334,44.67,0.00,100.0000,1.33,0.00,100.0000,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,wav2swf,SLIME,3,400.00,403.33,-0.8333,13.33,1.33,90.0000,6.00,1.00,83.3333,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,wav2swf,MOPT,3,405.33,400.00,1.3158,10.33,3.67,64.5161,4.33,2.33,46.1538,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,wav2swf,EcoFuzz,3,402.33,396.33,1.4913,12.00,0.67,94.4444,5.33,0.33,93.7500,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare w/o TriCrab,LLVM12_Main,wav2swf,AFLFast,3,405.67,406.67,-0.2465,11.33,1.67,85.2941,6.33,1.00,84.2105,cov_full;crash_full,None,wo_tricrab_3r
+FuzzSnare (Full),AFLpp_4.00c,mp3gain,AFL++,3,543,470.67,13.32,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+CatchFuzz,AFLpp_4.00c,mp3gain,AFL++,3,543,433,,0,0,,0,0,,Excluded,dry_run_SIGSEGV_8MB_map;zero_baseline_crashes,aflpp_400c_3r
+AntiFuzz,AFLpp_4.00c,mp3gain,AFL++,3,543,483.33,10.99,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),AFLpp_4.00c,mp3gain,AFL++,3,543,539,0.74,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+BranchTrap,AFLpp_4.00c,mp3gain,AFL++,3,543,540.33,0.49,0,1.67,,0,1,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+FuzzSnare (Full),AFLpp_4.00c,tiffsplit,AFL++,3,3442,1225.33,64.4,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+CatchFuzz,AFLpp_4.00c,tiffsplit,AFL++,3,3442,844,,0,0,,0,0,,Excluded,dry_run_SIGSEGV_8MB_map;zero_baseline_crashes,aflpp_400c_3r
+AntiFuzz,AFLpp_4.00c,tiffsplit,AFL++,3,3442,1280.33,62.8,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),AFLpp_4.00c,tiffsplit,AFL++,3,3442,3318.67,3.58,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+BranchTrap,AFLpp_4.00c,tiffsplit,AFL++,3,3442,3924.67,-14.02,0,0,,0,0,,aflpp_cov3,zero_baseline_crashes,aflpp_400c_3r
+FuzzSnare (Full),AFLpp_4.00c,pdftotext,AFL++,3,13805.67,9817.33,28.89,207,0,100.0000,7,0,100.0000,aflpp_cov3;aflpp_crash2,None,aflpp_400c_3r
+CatchFuzz,AFLpp_4.00c,pdftotext,AFL++,3,13805.67,8964,,207,0,,7,0,,Excluded,dry_run_SIGSEGV_8MB_map,aflpp_400c_3r
+AntiFuzz,AFLpp_4.00c,pdftotext,AFL++,3,13805.67,10093.67,26.89,207,0,100.0000,7,0,100.0000,aflpp_cov3;aflpp_crash2,None,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),AFLpp_4.00c,pdftotext,AFL++,3,13805.67,13067.67,5.35,207,147.33,28.8245,7,6.33,9.5238,aflpp_cov3;aflpp_crash2,None,aflpp_400c_3r
+BranchTrap,AFLpp_4.00c,pdftotext,AFL++,3,13805.67,13108.67,5.05,207,142.33,31.2399,7,5,28.5714,aflpp_cov3;aflpp_crash2,None,aflpp_400c_3r
+FuzzSnare (Full),AFLpp_4.00c,wav2swf,AFL++,3,4194304,2799015.33,,12.67,3,76.3158,5.67,1,82.3529,aflpp_crash2,cov_map_saturated_4MB,aflpp_400c_3r
+CatchFuzz,AFLpp_4.00c,wav2swf,AFL++,3,4194304,4194304,,12.67,26.67,-110.5263,5.67,8.67,-52.9412,aflpp_crash2,cov_map_saturated_4MB,aflpp_400c_3r
+AntiFuzz,AFLpp_4.00c,wav2swf,AFL++,3,4194304,4194304,,12.67,257.67,-1934.2105,5.67,6,-5.8824,aflpp_crash2,cov_map_saturated_4MB,aflpp_400c_3r
+FUZZIFICATION (SpeedBump + BranchTrap),AFLpp_4.00c,wav2swf,AFL++,3,4194304,2796326,,12.67,13.67,-7.8947,5.67,5.33,5.8824,aflpp_crash2,cov_map_saturated_4MB,aflpp_400c_3r
+BranchTrap,AFLpp_4.00c,wav2swf,AFL++,3,4194304,4194304,,12.67,14.67,-15.7895,5.67,5.33,5.8824,aflpp_crash2,cov_map_saturated_4MB,aflpp_400c_3r
+FuzzSnare (Full),Large_Utilities,xmllint,AFLFast,3,5187.33,3706,28.56,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,xmllint,MOPT,3,5948.67,4751,20.13,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,xmllint,EcoFuzz,3,5346.67,4063.33,24.0,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,xmllint,AFL++,3,5280.67,4753,9.99,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,readelf,AFLFast,3,5564.33,3288,40.91,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,readelf,MOPT,3,12939,5574.67,56.92,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,readelf,EcoFuzz,3,11179.67,3507,68.63,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r
+FuzzSnare (Full),Large_Utilities,readelf,AFL++,3,12158.67,3753.33,69.13,0,0,,0,0,,large_cov_only,zero_baseline_crashes,large_utilities_3r

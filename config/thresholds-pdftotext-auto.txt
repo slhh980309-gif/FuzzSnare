@@ -1,0 +1,22 @@
+# FuzzSnare gate thresholds, calibrated by fs_calibrate.py (session-grouped split)
+# DIRj = high: the feature votes when it rises above TAUj; low: when it falls below TAUj
+TAU1 = 0.06869784500000001   # SD(Y)
+DIR1 = low
+TAU2 = -8.2920436e-05   # Slope(Y)
+DIR2 = low
+TAU3 = 0.251258   # Range(Y)
+DIR3 = low
+TAU4 = 0.01116483   # SD(Std)
+DIR4 = low
+TAU5 = 1.1360102599999995e-05   # Slope(Std)
+DIR5 = high
+TAU6 = 0.04387605   # Range(Std)
+DIR6 = low
+ALPHA_US = 100
+T1 = 3
+T2 = 10
+T1C = 1000
+T2C = 5000
+MIN_N = 20
+ARM_N = 20000
+DMAX_US = 20000

@@ -1,0 +1,23 @@
+# Build outputs
+build/
+*.o
+*.so
+*.a
+*.bc
+*.ll
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Logs, temporary traces, and fuzzing outputs
+*.log
+*.tmp
+*.bak*
+logs/
+runs/
+pilots/
+output/
+.DS_Store
+Thumbs.db
